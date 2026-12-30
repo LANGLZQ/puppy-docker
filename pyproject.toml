@@ -1,0 +1,6 @@
+[project]
+name = "puppy-docker"
+version = "1.1.0"
+description = "小狗容器：Docker/Podman 轻量管理（无广告，不内置引擎）"
+requires-python = ">=3.9"
+dependencies = []
